@@ -159,7 +159,7 @@ className="w-full h-80 object-cover"
 
 <a
 href={`https://wa.me/5534991966434?text=${encodeURIComponent(
-`Olá! Gostaria de fazer o corte ${corteSelecionado.nome}.`
+`olá! gostaria de agendar um horario ${corteSelecionado.nome}.`
 )}`}
 target="_blank"
 rel="noopener noreferrer"
